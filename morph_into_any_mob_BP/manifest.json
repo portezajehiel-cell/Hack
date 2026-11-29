@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Morph Into Any Mob",
+    "description": "Disguise yourself as almost any mob! Use a renamed stick (Morph Wand) or /scriptevent morph:<mob>. Unmorph by sneaking with the wand.",
+    "uuid": "f067c921-8df6-44c5-b769-7e7a27adda84",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "91c4de16-b8cc-4cea-bdf8-250649851eec",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "data",
+      "uuid": "0bae9979-ca47-45e9-9e37-94b6843c074f",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.9.0"
+    }
+  ]
+}
